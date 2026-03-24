@@ -1,0 +1,7 @@
+mini-tiktok/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── templates/
+    └── index.html
